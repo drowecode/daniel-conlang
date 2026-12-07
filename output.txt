@@ -1,0 +1,23 @@
+sentences 5000 tokens 32443 types 110 mean len 6.49
+sample:
+   kerin daniel dan
+   tokal makier ke boran ko dhaniel su taran o dehim dha makier dan
+   koran le dan
+   ma kesim makier el
+   boran na su nagiel i
+   ma kesim daniel o wesir da habier i
+   shelin lyabien kabien i
+   kerin daniel i
+top 15: [('daniel', 2549, 7.9), ('i', 2533, 7.8), ('dhaniel', 1811, 5.6), ('dan', 1506, 4.6), ('su', 1454, 4.5), ('o', 1236, 3.8), ('ke', 1144, 3.5), ('ko', 1144, 3.5), ('ya', 903, 2.8), ('el', 730, 2.3), ('makier', 702, 2.2), ('solam', 662, 2.0), ('ma', 633, 2.0), ('na', 599, 1.8), ('selim', 552, 1.7)]
+zipf slope -1.34
+mean phonemes per word form (each form counted once): 1-10 2.7 11-50 4.8 51+ 5.07
+mean phonemes per word token (weighted by frequency): 1-10 3.01 11-50 4.74 51+ 5.14
+top10 share 46.3
+phonemes: [('a', 15.4), ('i', 13.0), ('e', 10.7), ('n', 10.2), ('l', 9.0), ('d', 5.2), ('k', 5.2), ('o', 4.9), ('m', 4.9), ('r', 4.5), ('s', 3.4), ('b', 2.4), ('dh', 2.2), ('aa', 1.4), ('t', 1.1), ('u', 1.1), ('g', 1.0), ('y', 1.0), ('h', 0.9), ('p', 0.7), ('sh', 0.7), ('ly', 0.5), ('ny', 0.2), ('w', 0.2)]
+consonant share d,n,l: 45.7
+consonant share coronal (t d n l r s dh): 66.8
+D-N-L noun forms share of tokens 19.3 incl da/dha/dan 26.0
+first 20 merges: ['a+n', 'i+e', 'l+_', 'ie+l_', 'd+an', 'm+_', 'r+_', 'a+_', 'd+h', 'dan+iel_', 'i+_', 'n+_', 'o+_', 'dh+an', 'k+e', 'a+m_', 'dhan+iel_', 'a+l_', 'an+_', 'a+k']
+tokenization (60 merges): koran_ | daniel_ | ke_ | solam_ | makier_ | ke_ | y o b al_ | b as iel_ | ko_ | ko_ | o_ | b e rin_ | dh a_ | su_ | k abien_ | ya_ | dhaniel_ | dan_
+rare words: w o s ar_ | ly abien_ | n y ak iel_ | ya_ | mak a ar_ | el_
+18 words -> 27 tokens
